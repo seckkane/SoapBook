@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<bindings version="3.0" xmlns="https://jakarta.ee/xml/ns/jaxb">
+  <!--
+
+Ce fichier a été généré par Eclipse Implementation of JAXB, v3.0.0 
+Voir https://eclipse-ee4j.github.io/jaxb-ri 
+Toute modification apportée à ce fichier sera perdue lors de la recompilation du schéma source. 
+Généré le : 2025.11.10 à 12:54:43 PM GMT 
+
+  -->
+  <bindings scd="x-schema::tns" xmlns:tns="http://example.com/books">
+    <schemaBindings map="false">
+      <package name="com.groupeisi.soaptestbis"/>
+    </schemaBindings>
+    <bindings scd="tns:GetBookRequest">
+      <class ref="com.groupeisi.soaptestbis.GetBookRequest"/>
+    </bindings>
+    <bindings scd="tns:GetBookResponse">
+      <class ref="com.groupeisi.soaptestbis.GetBookResponse"/>
+    </bindings>
+    <bindings scd="~tns:Book">
+      <class ref="com.groupeisi.soaptestbis.Book"/>
+    </bindings>
+    <bindings scd="tns:GetAllBooksRequest">
+      <class ref="com.groupeisi.soaptestbis.GetAllBooksRequest"/>
+    </bindings>
+    <bindings scd="tns:GetAllBooksResponse">
+      <class ref="com.groupeisi.soaptestbis.GetAllBooksResponse"/>
+    </bindings>
+    <bindings scd="tns:AddBookRequest">
+      <class ref="com.groupeisi.soaptestbis.AddBookRequest"/>
+    </bindings>
+    <bindings scd="tns:AddBookResponse">
+      <class ref="com.groupeisi.soaptestbis.AddBookResponse"/>
+    </bindings>
+    <bindings scd="tns:UpdateBookRequest">
+      <class ref="com.groupeisi.soaptestbis.UpdateBookRequest"/>
+    </bindings>
+    <bindings scd="tns:UpdateBookResponse">
+      <class ref="com.groupeisi.soaptestbis.UpdateBookResponse"/>
+    </bindings>
+    <bindings scd="tns:DeleteBookRequest">
+      <class ref="com.groupeisi.soaptestbis.DeleteBookRequest"/>
+    </bindings>
+    <bindings scd="tns:DeleteBookResponse">
+      <class ref="com.groupeisi.soaptestbis.DeleteBookResponse"/>
+    </bindings>
+  </bindings>
+</bindings>
+

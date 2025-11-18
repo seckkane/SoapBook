@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<bindings version="3.0" xmlns="https://jakarta.ee/xml/ns/jaxb">
+  <!--
+
+Ce fichier a été généré par Eclipse Implementation of JAXB, v3.0.0 
+Voir https://eclipse-ee4j.github.io/jaxb-ri 
+Toute modification apportée à ce fichier sera perdue lors de la recompilation du schéma source. 
+Généré le : 2025.11.10 à 01:29:23 PM GMT 
+
+  -->
+  <bindings scd="x-schema::tns" xmlns:tns="http://example.com/books">
+    <schemaBindings map="false">
+      <package name="com.groupeisi.soaptestbis.generated"/>
+    </schemaBindings>
+    <bindings scd="tns:GetBookRequest">
+      <class ref="com.groupeisi.soaptestbis.generated.GetBookRequest"/>
+    </bindings>
+    <bindings scd="tns:GetBookResponse">
+      <class ref="com.groupeisi.soaptestbis.generated.GetBookResponse"/>
+    </bindings>
+    <bindings scd="~tns:Book">
+      <class ref="com.groupeisi.soaptestbis.generated.Book"/>
+    </bindings>
+    <bindings scd="tns:GetAllBooksRequest">
+      <class ref="com.groupeisi.soaptestbis.generated.GetAllBooksRequest"/>
+    </bindings>
+    <bindings scd="tns:GetAllBooksResponse">
+      <class ref="com.groupeisi.soaptestbis.generated.GetAllBooksResponse"/>
+    </bindings>
+    <bindings scd="tns:AddBookRequest">
+      <class ref="com.groupeisi.soaptestbis.generated.AddBookRequest"/>
+    </bindings>
+    <bindings scd="tns:AddBookResponse">
+      <class ref="com.groupeisi.soaptestbis.generated.AddBookResponse"/>
+    </bindings>
+    <bindings scd="tns:UpdateBookRequest">
+      <class ref="com.groupeisi.soaptestbis.generated.UpdateBookRequest"/>
+    </bindings>
+    <bindings scd="tns:UpdateBookResponse">
+      <class ref="com.groupeisi.soaptestbis.generated.UpdateBookResponse"/>
+    </bindings>
+    <bindings scd="tns:DeleteBookRequest">
+      <class ref="com.groupeisi.soaptestbis.generated.DeleteBookRequest"/>
+    </bindings>
+    <bindings scd="tns:DeleteBookResponse">
+      <class ref="com.groupeisi.soaptestbis.generated.DeleteBookResponse"/>
+    </bindings>
+  </bindings>
+</bindings>
+
